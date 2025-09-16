@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>Responsive Landing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#">Brand</a>
+      <nav class="nav" aria-label="주 내비게이션">
+        <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="navMenu" aria-label="메뉴 열기">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+        <ul id="navMenu" class="nav-menu">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="btn btn-sm" href="#cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <h1>당신의 아이디어를 더 빠르게</h1>
+          <p>심플한 워크플로우와 현대적인 UI로 생산성을 높이세요. 어떤 디바이스에서도 완벽하게 보입니다.</p>
+          <div class="hero-actions">
+            <a href="#cta" class="btn btn-lg">시작하기</a>
+            <a href="#features" class="btn btn-ghost btn-lg">자세히 보기</a>
+          </div>
+        </div>
+        <div class="hero-media" aria-hidden="true">
+          <div class="mockup-card">
+            <div class="mockup-header">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="mockup-body">
+              <div class="skeleton skeleton-lg"></div>
+              <div class="skeleton-group">
+                <div class="skeleton"></div>
+                <div class="skeleton"></div>
+                <div class="skeleton"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section features">
+      <div class="container">
+        <h2>핵심 기능</h2>
+        <div class="grid grid-3">
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>빠른 성능</h3>
+            <p>최적화된 리소스 로딩과 가벼운 DOM 구조로 부드럽게 동작합니다.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🎨</div>
+            <h3>모던 디자인</h3>
+            <p>시선을 사로잡는 타이포그래피와 컬러 시스템을 제공합니다.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🔒</div>
+            <h3>보안 고려</h3>
+            <p>접근성, 보안 헤더, 다크모드 대비 등을 기본 제공합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section pricing">
+      <div class="container">
+        <h2>가격</h2>
+        <div class="grid grid-3">
+          <article class="price-card">
+            <h3>Free</h3>
+            <p class="price">₩0</p>
+            <ul class="list">
+              <li>기본 기능</li>
+              <li>커뮤니티 지원</li>
+            </ul>
+            <a href="#cta" class="btn btn-block">선택</a>
+          </article>
+          <article class="price-card featured">
+            <h3>Pro</h3>
+            <p class="price">₩12,000<span class="period">/월</span></p>
+            <ul class="list">
+              <li>모든 기능</li>
+              <li>우선 지원</li>
+            </ul>
+            <a href="#cta" class="btn btn-block">선택</a>
+          </article>
+          <article class="price-card">
+            <h3>Team</h3>
+            <p class="price">₩29,000<span class="period">/월</span></p>
+            <ul class="list">
+              <li>팀 협업</li>
+              <li>고급 보안</li>
+            </ul>
+            <a href="#cta" class="btn btn-block">선택</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section faq">
+      <div class="container">
+        <h2>자주 묻는 질문</h2>
+        <details>
+          <summary>반응형은 어떻게 동작하나요?</summary>
+          <p>모바일 퍼스트로 설계하고, `min-width` 미디어 쿼리로 데스크탑 최적화를 합니다.</p>
+        </details>
+        <details>
+          <summary>브라우저 지원은?</summary>
+          <p>최근 2세대 메이저 브라우저를 목표로 합니다.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="cta" class="section cta">
+      <div class="container cta-inner">
+        <h2>지금 바로 시작해보세요</h2>
+        <form class="cta-form" onsubmit="return false;">
+          <label for="email" class="sr-only">이메일</label>
+          <input id="email" type="email" placeholder="이메일 주소" required>
+          <button id="ctaBtn" class="btn" type="submit">가입</button>
+        </form>
+        <p class="fine-print">가입 시 약관에 동의하는 것으로 간주됩니다.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <small>© 2025 Brand Co. All rights reserved.</small>
+      <div class="footer-links">
+        <a href="#">개인정보 처리방침</a>
+        <a href="#">이용 약관</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
